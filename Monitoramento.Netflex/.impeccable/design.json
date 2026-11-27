@@ -1,0 +1,888 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-25T04:08:57.604Z",
+  "title": "Design System: Monitoramento Netflex",
+  "extensions": {
+    "colorMeta": {
+      "laranja-acao": {
+        "role": "primary",
+        "displayName": "Laranja de Ação",
+        "canonical": "#f46414",
+        "tonalRamp": [
+          "oklch(15% 0.19 45)",
+          "oklch(25% 0.19 45)",
+          "oklch(35% 0.19 45)",
+          "oklch(48% 0.19 45)",
+          "oklch(60% 0.19 45)",
+          "oklch(72% 0.19 45)",
+          "oklch(84% 0.19 45)",
+          "oklch(95% 0.19 45)"
+        ]
+      },
+      "sobre-acao": {
+        "role": "neutral",
+        "displayName": "Quase-Preto de Ação",
+        "canonical": "#111318",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "marinho-marca": {
+        "role": "secondary",
+        "displayName": "Marinho Netflex",
+        "canonical": "#0f2351",
+        "tonalRamp": [
+          "oklch(15% 0.1 265)",
+          "oklch(25% 0.1 265)",
+          "oklch(35% 0.1 265)",
+          "oklch(48% 0.1 265)",
+          "oklch(60% 0.1 265)",
+          "oklch(72% 0.1 265)",
+          "oklch(84% 0.1 265)",
+          "oklch(95% 0.1 265)"
+        ]
+      },
+      "azul-marca": {
+        "role": "secondary",
+        "displayName": "Azul Netflex",
+        "canonical": "#2b3dbc",
+        "tonalRamp": [
+          "oklch(15% 0.18 270)",
+          "oklch(25% 0.18 270)",
+          "oklch(35% 0.18 270)",
+          "oklch(48% 0.18 270)",
+          "oklch(60% 0.18 270)",
+          "oklch(72% 0.18 270)",
+          "oklch(84% 0.18 270)",
+          "oklch(95% 0.18 270)"
+        ]
+      },
+      "lateral-fundo-escuro": {
+        "role": "secondary",
+        "displayName": "Marinho do Menu (escuro)",
+        "canonical": "#0a1530",
+        "tonalRamp": [
+          "oklch(15% 0.08 265)",
+          "oklch(25% 0.08 265)",
+          "oklch(35% 0.08 265)",
+          "oklch(48% 0.08 265)",
+          "oklch(60% 0.08 265)",
+          "oklch(72% 0.08 265)",
+          "oklch(84% 0.08 265)",
+          "oklch(95% 0.08 265)"
+        ]
+      },
+      "lateral-ativo-escuro": {
+        "role": "secondary",
+        "displayName": "Marinho Ativo (escuro)",
+        "canonical": "#17295e",
+        "tonalRamp": [
+          "oklch(15% 0.1 265)",
+          "oklch(25% 0.1 265)",
+          "oklch(35% 0.1 265)",
+          "oklch(48% 0.1 265)",
+          "oklch(60% 0.1 265)",
+          "oklch(72% 0.1 265)",
+          "oklch(84% 0.1 265)",
+          "oklch(95% 0.1 265)"
+        ]
+      },
+      "lateral-texto": {
+        "role": "neutral",
+        "displayName": "Texto do Menu",
+        "canonical": "#c6d0e6",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "lateral-texto-2": {
+        "role": "neutral",
+        "displayName": "Texto do Menu Secundário",
+        "canonical": "#8796b8",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "fundo-escuro": {
+        "role": "neutral",
+        "displayName": "Fundo (escuro)",
+        "canonical": "#0c1016",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "painel-escuro": {
+        "role": "neutral",
+        "displayName": "Painel (escuro)",
+        "canonical": "#121821",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "painel-2-escuro": {
+        "role": "neutral",
+        "displayName": "Painel-2 (escuro)",
+        "canonical": "#171f2a",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "painel-3-escuro": {
+        "role": "neutral",
+        "displayName": "Painel-3 (escuro)",
+        "canonical": "#1d2734",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "borda-escuro": {
+        "role": "neutral",
+        "displayName": "Borda (escuro)",
+        "canonical": "#232d3b",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "borda-forte-escuro": {
+        "role": "neutral",
+        "displayName": "Borda Forte (escuro)",
+        "canonical": "#2f3b4c",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "texto-escuro": {
+        "role": "neutral",
+        "displayName": "Texto (escuro)",
+        "canonical": "#e6ebf2",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "texto-2-escuro": {
+        "role": "neutral",
+        "displayName": "Texto-2 (escuro)",
+        "canonical": "#a3afc0",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "texto-3-escuro": {
+        "role": "neutral",
+        "displayName": "Texto-3 (escuro)",
+        "canonical": "#7c899c",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "link-escuro": {
+        "role": "secondary",
+        "displayName": "Link (escuro)",
+        "canonical": "#93a7ff",
+        "tonalRamp": [
+          "oklch(15% 0.15 272)",
+          "oklch(25% 0.15 272)",
+          "oklch(35% 0.15 272)",
+          "oklch(48% 0.15 272)",
+          "oklch(60% 0.15 272)",
+          "oklch(72% 0.15 272)",
+          "oklch(84% 0.15 272)",
+          "oklch(95% 0.15 272)"
+        ]
+      },
+      "fundo-claro": {
+        "role": "neutral",
+        "displayName": "Fundo (claro)",
+        "canonical": "#f2f4f7",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "painel-claro": {
+        "role": "neutral",
+        "displayName": "Painel (claro)",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "painel-2-claro": {
+        "role": "neutral",
+        "displayName": "Painel-2 (claro)",
+        "canonical": "#f7f8fa",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "painel-3-claro": {
+        "role": "neutral",
+        "displayName": "Painel-3 (claro)",
+        "canonical": "#eef1f5",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "borda-claro": {
+        "role": "neutral",
+        "displayName": "Borda (claro)",
+        "canonical": "#e1e5eb",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "borda-forte-claro": {
+        "role": "neutral",
+        "displayName": "Borda Forte (claro)",
+        "canonical": "#cdd4de",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "texto-claro": {
+        "role": "neutral",
+        "displayName": "Texto (claro)",
+        "canonical": "#1b2430",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "texto-2-claro": {
+        "role": "neutral",
+        "displayName": "Texto-2 (claro)",
+        "canonical": "#536174",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "texto-3-claro": {
+        "role": "neutral",
+        "displayName": "Texto-3 (claro)",
+        "canonical": "#627083",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "texto-sobre-gravidade": {
+        "role": "neutral",
+        "displayName": "Texto sobre Gravidade",
+        "canonical": "#10131a",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "st-up-escuro": {
+        "role": "tertiary",
+        "displayName": "Verde Ativo (escuro)",
+        "canonical": "#3fb950",
+        "tonalRamp": [
+          "oklch(15% 0.17 145)",
+          "oklch(25% 0.17 145)",
+          "oklch(35% 0.17 145)",
+          "oklch(48% 0.17 145)",
+          "oklch(60% 0.17 145)",
+          "oklch(72% 0.17 145)",
+          "oklch(84% 0.17 145)",
+          "oklch(95% 0.17 145)"
+        ]
+      },
+      "st-up-claro": {
+        "role": "tertiary",
+        "displayName": "Verde Ativo (claro)",
+        "canonical": "#1f9d48",
+        "tonalRamp": [
+          "oklch(15% 0.17 145)",
+          "oklch(25% 0.17 145)",
+          "oklch(35% 0.17 145)",
+          "oklch(48% 0.17 145)",
+          "oklch(60% 0.17 145)",
+          "oklch(72% 0.17 145)",
+          "oklch(84% 0.17 145)",
+          "oklch(95% 0.17 145)"
+        ]
+      },
+      "st-warn-escuro": {
+        "role": "tertiary",
+        "displayName": "Âmbar Aviso (escuro)",
+        "canonical": "#e3b341",
+        "tonalRamp": [
+          "oklch(15% 0.14 85)",
+          "oklch(25% 0.14 85)",
+          "oklch(35% 0.14 85)",
+          "oklch(48% 0.14 85)",
+          "oklch(60% 0.14 85)",
+          "oklch(72% 0.14 85)",
+          "oklch(84% 0.14 85)",
+          "oklch(95% 0.14 85)"
+        ]
+      },
+      "st-warn-claro": {
+        "role": "tertiary",
+        "displayName": "Âmbar Aviso (claro)",
+        "canonical": "#c99112",
+        "tonalRamp": [
+          "oklch(15% 0.14 85)",
+          "oklch(25% 0.14 85)",
+          "oklch(35% 0.14 85)",
+          "oklch(48% 0.14 85)",
+          "oklch(60% 0.14 85)",
+          "oklch(72% 0.14 85)",
+          "oklch(84% 0.14 85)",
+          "oklch(95% 0.14 85)"
+        ]
+      },
+      "st-down-escuro": {
+        "role": "tertiary",
+        "displayName": "Vermelho Inativo (escuro)",
+        "canonical": "#f05454",
+        "tonalRamp": [
+          "oklch(15% 0.19 25)",
+          "oklch(25% 0.19 25)",
+          "oklch(35% 0.19 25)",
+          "oklch(48% 0.19 25)",
+          "oklch(60% 0.19 25)",
+          "oklch(72% 0.19 25)",
+          "oklch(84% 0.19 25)",
+          "oklch(95% 0.19 25)"
+        ]
+      },
+      "st-down-claro": {
+        "role": "tertiary",
+        "displayName": "Vermelho Inativo (claro)",
+        "canonical": "#d93a3a",
+        "tonalRamp": [
+          "oklch(15% 0.19 25)",
+          "oklch(25% 0.19 25)",
+          "oklch(35% 0.19 25)",
+          "oklch(48% 0.19 25)",
+          "oklch(60% 0.19 25)",
+          "oklch(72% 0.19 25)",
+          "oklch(84% 0.19 25)",
+          "oklch(95% 0.19 25)"
+        ]
+      },
+      "st-partial-escuro": {
+        "role": "tertiary",
+        "displayName": "Salmão Inativo Parcial (escuro)",
+        "canonical": "#f0886e",
+        "tonalRamp": [
+          "oklch(15% 0.14 35)",
+          "oklch(25% 0.14 35)",
+          "oklch(35% 0.14 35)",
+          "oklch(48% 0.14 35)",
+          "oklch(60% 0.14 35)",
+          "oklch(72% 0.14 35)",
+          "oklch(84% 0.14 35)",
+          "oklch(95% 0.14 35)"
+        ]
+      },
+      "st-partial-claro": {
+        "role": "tertiary",
+        "displayName": "Salmão Inativo Parcial (claro)",
+        "canonical": "#e0684e",
+        "tonalRamp": [
+          "oklch(15% 0.14 35)",
+          "oklch(25% 0.14 35)",
+          "oklch(35% 0.14 35)",
+          "oklch(48% 0.14 35)",
+          "oklch(60% 0.14 35)",
+          "oklch(72% 0.14 35)",
+          "oklch(84% 0.14 35)",
+          "oklch(95% 0.14 35)"
+        ]
+      },
+      "st-ack-escuro": {
+        "role": "tertiary",
+        "displayName": "Violeta Reconhecido (escuro)",
+        "canonical": "#a99cf0",
+        "tonalRamp": [
+          "oklch(15% 0.15 290)",
+          "oklch(25% 0.15 290)",
+          "oklch(35% 0.15 290)",
+          "oklch(48% 0.15 290)",
+          "oklch(60% 0.15 290)",
+          "oklch(72% 0.15 290)",
+          "oklch(84% 0.15 290)",
+          "oklch(95% 0.15 290)"
+        ]
+      },
+      "st-ack-claro": {
+        "role": "tertiary",
+        "displayName": "Violeta Reconhecido (claro)",
+        "canonical": "#6f5bd0",
+        "tonalRamp": [
+          "oklch(15% 0.15 290)",
+          "oklch(25% 0.15 290)",
+          "oklch(35% 0.15 290)",
+          "oklch(48% 0.15 290)",
+          "oklch(60% 0.15 290)",
+          "oklch(72% 0.15 290)",
+          "oklch(84% 0.15 290)",
+          "oklch(95% 0.15 290)"
+        ]
+      },
+      "st-unusual-escuro": {
+        "role": "tertiary",
+        "displayName": "Ocre Incomum (escuro)",
+        "canonical": "#d9a066",
+        "tonalRamp": [
+          "oklch(15% 0.1 65)",
+          "oklch(25% 0.1 65)",
+          "oklch(35% 0.1 65)",
+          "oklch(48% 0.1 65)",
+          "oklch(60% 0.1 65)",
+          "oklch(72% 0.1 65)",
+          "oklch(84% 0.1 65)",
+          "oklch(95% 0.1 65)"
+        ]
+      },
+      "st-unusual-claro": {
+        "role": "tertiary",
+        "displayName": "Ocre Incomum (claro)",
+        "canonical": "#b8822f",
+        "tonalRamp": [
+          "oklch(15% 0.1 65)",
+          "oklch(25% 0.1 65)",
+          "oklch(35% 0.1 65)",
+          "oklch(48% 0.1 65)",
+          "oklch(60% 0.1 65)",
+          "oklch(72% 0.1 65)",
+          "oklch(84% 0.1 65)",
+          "oklch(95% 0.1 65)"
+        ]
+      },
+      "st-paused-escuro": {
+        "role": "tertiary",
+        "displayName": "Azul Pausado (escuro)",
+        "canonical": "#6ea8fe",
+        "tonalRamp": [
+          "oklch(15% 0.15 255)",
+          "oklch(25% 0.15 255)",
+          "oklch(35% 0.15 255)",
+          "oklch(48% 0.15 255)",
+          "oklch(60% 0.15 255)",
+          "oklch(72% 0.15 255)",
+          "oklch(84% 0.15 255)",
+          "oklch(95% 0.15 255)"
+        ]
+      },
+      "st-paused-claro": {
+        "role": "tertiary",
+        "displayName": "Azul Pausado (claro)",
+        "canonical": "#3b7ddd",
+        "tonalRamp": [
+          "oklch(15% 0.15 255)",
+          "oklch(25% 0.15 255)",
+          "oklch(35% 0.15 255)",
+          "oklch(48% 0.15 255)",
+          "oklch(60% 0.15 255)",
+          "oklch(72% 0.15 255)",
+          "oklch(84% 0.15 255)",
+          "oklch(95% 0.15 255)"
+        ]
+      },
+      "st-unknown-escuro": {
+        "role": "tertiary",
+        "displayName": "Cinza Desconhecido (escuro)",
+        "canonical": "#8b97a8",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      },
+      "st-unknown-claro": {
+        "role": "tertiary",
+        "displayName": "Cinza Desconhecido (claro)",
+        "canonical": "#7d8898",
+        "tonalRamp": [
+          "oklch(15% 0.02 255)",
+          "oklch(25% 0.02 255)",
+          "oklch(35% 0.02 255)",
+          "oklch(48% 0.02 255)",
+          "oklch(60% 0.02 255)",
+          "oklch(72% 0.02 255)",
+          "oklch(84% 0.02 255)",
+          "oklch(95% 0.02 255)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "O h1 de cada tela, um só."
+      },
+      "stat": {
+        "displayName": "Stat",
+        "purpose": "Número dos indicadores do topo; 24px no celular."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Título de painel e h2."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido; células de tabela em 13px."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Botões, entradas e selects; primário em 700."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Cabeçalho de tabela, célula de gravidade, contadores."
+      },
+      "nav-group": {
+        "displayName": "Nav group",
+        "purpose": "Só os grupos do menu lateral e o título do resumo de estados, em maiúsculas."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Código e atalhos de teclado (kbd)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sombra-escuro",
+        "value": "0 6px 16px #00000066",
+        "purpose": "Só o que flutua: sugestões da busca e gaveta do menu (tema escuro)."
+      },
+      {
+        "name": "sombra-claro",
+        "value": "0 6px 16px #1b243022",
+        "purpose": "O mesmo, tema claro."
+      },
+      {
+        "name": "halo-estado",
+        "value": "0 0 0 3px color-mix(in srgb, currentColor 22%, transparent)",
+        "purpose": "Anel do ponto Ao vivo; contorno, não elevação."
+      }
+    ],
+    "motion": [
+      {
+        "name": "gaveta",
+        "value": "transform .2s ease-out",
+        "purpose": "Menu lateral deslizando no celular."
+      },
+      {
+        "name": "realce-segmento",
+        "value": "opacity .15s",
+        "purpose": "Esmaecer segmentos e legenda ao apontar um estado."
+      },
+      {
+        "name": "pisca-alarme",
+        "value": "pisca 1.6s ease-in-out 5",
+        "purpose": "Selo de novos alarmes pisca cinco vezes e para."
+      },
+      {
+        "name": "reduzido",
+        "value": "prefers-reduced-motion: reduce desliga animação e transição",
+        "purpose": "Acessibilidade."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "telao",
+        "value": "min-width: 1900px (zoom 1.15)"
+      },
+      {
+        "name": "desk",
+        "value": "max-width: 1280px"
+      },
+      {
+        "name": "gaveta",
+        "value": "max-width: 960px"
+      },
+      {
+        "name": "celular",
+        "value": "max-width: 640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botão primário",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Só ação: Reconhecer, Confirmar, Abrir, Salvar.",
+      "html": "<button class=\"ds-btn-prim\">Reconhecer…</button>",
+      "css": ".ds-btn-prim{font:700 13px Manrope,Segoe UI,system-ui,sans-serif;background:#f46414;color:#111318;border:1px solid #f46414;border-radius:4px;padding:6px 11px;min-height:32px;cursor:pointer}.ds-btn-prim:hover{filter:brightness(1.06)}.ds-btn-prim:focus-visible{outline:2px solid #f46414;outline-offset:2px}"
+    },
+    {
+      "name": "Botão secundário",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Ações de apoio: Abrir tíquete, Cancelar, Dispensar.",
+      "html": "<button class=\"ds-btn\">Abrir tíquete</button>",
+      "css": ".ds-btn{font:600 13px Manrope,Segoe UI,system-ui,sans-serif;background:#171f2a;color:#e6ebf2;border:1px solid #2f3b4c;border-radius:4px;padding:6px 11px;min-height:32px;cursor:pointer}.ds-btn:hover{background:#1d2734}.ds-btn:focus-visible{outline:2px solid #f46414;outline-offset:2px}"
+    },
+    {
+      "name": "Campo de busca",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Busca da barra, com atalho /.",
+      "html": "<input class=\"ds-input\" type=\"search\" placeholder=\"Buscar equipamento, sensor ou IP\">",
+      "css": ".ds-input{font:13px Manrope,Segoe UI,system-ui,sans-serif;background:#171f2a;color:#e6ebf2;border:1px solid #2f3b4c;border-radius:4px;padding:6px 11px;min-height:32px;width:300px;caret-color:#f46414}.ds-input::placeholder{color:#7c899c}.ds-input:focus-visible{outline:2px solid #f46414;outline-offset:2px}"
+    },
+    {
+      "name": "Menu lateral",
+      "kind": "nav",
+      "refersTo": "nav-item",
+      "description": "Navegação marinha com grupo, ícone de traço e contagem.",
+      "html": "<nav class=\"ds-nav\"><div class=\"ds-grupo\">Operação</div><a class=\"ds-on\" href=\"#\"><svg viewBox=\"0 0 24 24\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"9\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"5\" rx=\"1\"/><rect x=\"14\" y=\"12\" width=\"7\" height=\"9\" rx=\"1\"/><rect x=\"3\" y=\"16\" width=\"7\" height=\"5\" rx=\"1\"/></svg>Visão geral</a><a href=\"#\"><svg viewBox=\"0 0 24 24\"><path d=\"M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9\"/><path d=\"M10.3 21a1.9 1.9 0 0 0 3.4 0\"/></svg>Alarmes<span>13</span></a></nav>",
+      "css": ".ds-nav{background:#0a1530;padding:10px 8px;width:232px;font-family:Manrope,Segoe UI,system-ui,sans-serif}.ds-grupo{margin:12px 10px 4px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8796b8}.ds-nav a{display:flex;align-items:center;gap:11px;padding:7px 10px;margin:1px 0;border-radius:4px;color:#c6d0e6;font-weight:600;font-size:13.5px;text-decoration:none}.ds-nav a:hover{background:#ffffff10;color:#fff}.ds-nav a.ds-on{background:#17295e;color:#fff}.ds-nav a span{margin-left:auto;font-size:12px;font-weight:700;color:#8796b8}.ds-nav svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.ds-nav a:focus-visible{outline:2px solid #f46414;outline-offset:2px}"
+    },
+    {
+      "name": "Chip de filtro",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Filtro em pílula; marcado sobe um degrau tonal.",
+      "html": "<label class=\"ds-chip\"><input type=\"checkbox\" checked> Só problemas</label>",
+      "css": ".ds-chip{display:inline-flex;gap:6px;align-items:center;padding:4px 10px;border:1px solid #2f3b4c;border-radius:999px;font:600 12px Manrope,Segoe UI,system-ui,sans-serif;color:#e6ebf2;background:#121821;cursor:pointer}.ds-chip:has(input:checked){background:#1d2734;border-color:#7c899c}"
+    },
+    {
+      "name": "Painel",
+      "kind": "card",
+      "refersTo": "painel",
+      "description": "Painel plano com cabeçalho fino, no modelo do Grafana.",
+      "html": "<section class=\"ds-painel\"><header><h2>Incidentes</h2><a href=\"#\">ver alarmes um a um</a></header><div class=\"ds-pc\"><b>6</b> em atendimento</div></section>",
+      "css": ".ds-painel{background:#121821;border:1px solid #232d3b;border-radius:6px;color:#e6ebf2;font:14px/1.5 Manrope,Segoe UI,system-ui,sans-serif;font-variant-numeric:tabular-nums}.ds-painel header{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;min-height:42px;border-bottom:1px solid #232d3b}.ds-painel h2{margin:0;font-size:13.5px;font-weight:700}.ds-painel a{font-size:12px;color:#93a7ff;text-decoration:none}.ds-painel a:hover{text-decoration:underline}.ds-pc{padding:12px 14px}.ds-pc b{font-size:30px;letter-spacing:-.02em}"
+    },
+    {
+      "name": "Célula de gravidade",
+      "kind": "custom",
+      "refersTo": "celula-gravidade",
+      "description": "Gravidade preenchida na cor do estado, com o tempo decorrido embaixo.",
+      "html": "<div><span class=\"ds-gr\" style=\"--c:#f05454\">Inativo</span><div class=\"ds-grt\">há 3 h</div></div><div><span class=\"ds-gr\" style=\"--c:#a99cf0\">Inativo reconhecido</span><div class=\"ds-grt\">há 1 h</div></div>",
+      "css": ".ds-gr{display:inline-block;min-width:92px;padding:4px 10px;border-radius:3px;font:700 12px Manrope,Segoe UI,system-ui,sans-serif;color:#10131a;background:var(--c);text-align:center;white-space:nowrap}.ds-grt{margin:6px 0 10px;font:12px Manrope,Segoe UI,system-ui,sans-serif;color:#a3afc0}"
+    },
+    {
+      "name": "Resumo de estados",
+      "kind": "custom",
+      "refersTo": "nav-item",
+      "description": "Linhas quietas no rodapé do menu: ponto, rótulo, contagem.",
+      "html": "<div class=\"ds-faixa\"><a href=\"#\" style=\"--c:#f05454\">Inativo<b>7</b></a><a href=\"#\" style=\"--c:#a99cf0\">Inativo reconhecido<b>2</b></a><a href=\"#\" style=\"--c:#3fb950\">Ativo<b>9</b></a></div>",
+      "css": ".ds-faixa{display:grid;gap:3px;background:#0a1530;padding:12px 16px;width:232px}.ds-faixa a{display:flex;align-items:center;gap:8px;padding:2px 8px;border-radius:3px;color:#c6d0e6;font:12px Manrope,Segoe UI,system-ui,sans-serif;text-decoration:none}.ds-faixa a::before{content:\"\";width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}.ds-faixa b{margin-left:auto;color:#fff;font-variant-numeric:tabular-nums}.ds-faixa a:hover{background:#17295e}.ds-faixa a:focus-visible{outline:2px solid #f46414;outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "O console da categoria, executado com capricho",
+    "overview": "O Monitoramento Netflex é um console de operação no padrão que o operador de NOC já conhece (Grafana, Zabbix, NetBox), com a marca Netflex e nenhum enfeite próprio. A tela é densa e plana: menu lateral marinho com ícones e rótulos, barra superior fina com trilha, busca e tema, painéis de cabeçalho fino sobre um fundo azul-acinzentado, tabelas de cabeçalho discreto. Tudo serve à pergunta \"quem está sem serviço e por quê\", lida de perto na estação, de longe no telão e de pé no celular.\n\nA cor é linguagem de estado, não decoração. Oito estados de sensor têm cor própria e aparecem como célula preenchida, ponto ou barra; o laranja da marca fica fora desse vocabulário e só diz \"aja aqui\". Os temas escuro e claro saem dos mesmos tokens com valores próprios; o menu lateral fica sempre no marinho da marca, nos dois temas.\n\nO sistema recusa o bento de cartões soltos e o NOC escuro com brilho: nada de gradiente, vidro, sombra decorativa ou neon. Profundidade é tonal (fundo, painel, painel-2, painel-3) e bordas de 1px.",
+    "keyCharacteristics": [
+      "Menu lateral marinho fixo (232px) e barra superior de 52px, nos dois temas.",
+      "Painéis planos com cabeçalho fino e corpo; grade de 12 colunas com 12px de vão.",
+      "Laranja reservado para ação; estado só pela paleta `--st-*`.",
+      "Números tabulares em todo o corpo; Manrope única, do rótulo ao indicador.",
+      "Densidade de ferramenta: corpo 14px, controles 13px, rótulos 12px."
+    ],
+    "rules": [
+      {
+        "name": "A Regra do Laranja Que Age",
+        "body": "O laranja (#F46414) marca só ação: botão primário, foco no tema escuro, selo de novos alarmes. Nunca é dado, série, estado ou gravidade. Se um elemento laranja não pode ser clicado nem é o foco, está errado.",
+        "section": "colors"
+      },
+      {
+        "name": "A Regra do Reconhecido Violeta",
+        "body": "\"Reconhecido\" (em atendimento) é violeta (`--st-ack`), em toda tela: lista de problemas, faixa de estados, legenda. Não pinte reconhecido de verde, azul ou cinza.",
+        "section": "colors"
+      },
+      {
+        "name": "A Regra de Um Par por Estado",
+        "body": "Todo estado novo ganha um valor no tema escuro e um no claro; nada de hex de estado escrito direto no componente.",
+        "section": "colors"
+      },
+      {
+        "name": "A Regra do Número Tabular",
+        "body": "Todo número que se atualiza (contagem, percentual, dBm, tempo) é tabular. Não desligue `tnum` em painel nenhum.",
+        "section": "typography"
+      },
+      {
+        "name": "A Regra da Topologia Que Cabe",
+        "body": "Largura do nó e vão entre colunas da topologia se ajustam à área útil (tela menos menu e respiro): nó de 150px a 196px, vão de 40px a 160px. Abaixo do mínimo de 150px o nó não encolhe mais; no celular o mapa rola na horizontal.",
+        "section": "layout"
+      },
+      {
+        "name": "A Regra do Plano",
+        "body": "Painéis, cartões e tabelas não têm sombra. Se algo não flutua por cima de outra coisa, a separação é tonal e por borda.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** reservar o laranja (#F46414) para botão primário, foco no tema escuro e selo de novos alarmes.",
+      "**Do** mostrar gravidade como célula preenchida na cor do estado, com o tempo decorrido embaixo.",
+      "**Do** pintar o estado reconhecido de violeta (`--st-ack`) em toda tela.",
+      "**Do** resumir estados no menu lateral em linhas quietas: ponto, rótulo, contagem.",
+      "**Do** desenhar séries com segmentos retos entre leituras reais.",
+      "**Do** ajustar nó e vão da topologia à área útil, com mínimo de 150px e rolagem horizontal no celular.",
+      "**Do** dar a cada token de estado um valor para o tema escuro e outro para o claro.",
+      "**Do** manter números tabulares e a Manrope em todo o console."
+    ],
+    "donts": [
+      "**Don't** usar laranja em dado, série, estado, gravidade ou destaque decorativo.",
+      "**Don't** suavizar curvas de série; a curva inventa valores entre leituras.",
+      "**Don't** pôr sombra em painel, cartão ou tabela; sombra é só para o que flutua.",
+      "**Don't** usar gradiente, brilho, vidro ou neon de \"NOC escuro\".",
+      "**Don't** soltar indicadores como cartões de bento; tudo é painel com cabeçalho na grade de 12 colunas.",
+      "**Don't** cobrir o conteúdo com aviso flutuante; avisos entram no fluxo.",
+      "**Don't** escrever hex de estado direto no componente; use `--st-*`."
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+*.log
+Monitoramento.Netflex/api/config.json
+
+# === Variáveis de ambiente: nunca vão para o Git ===
+.env
+.env.*
+!.env.example

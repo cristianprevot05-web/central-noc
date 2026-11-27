@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direções visuais</title>
+<style>
+  @font-face { font-family: "Manrope"; src: url("../assets/manrope.ttf") format("truetype"); font-weight: 200 800; }
+  /* tokens da marca (módulo netflex do Zabbix) */
+  :root { --nf-ground:#071421; --nf-surface:#0b1b2b; --nf-panel:#102238; --nf-raised:#162b42; --nf-line:#294055; --nf-line-q:#1b3044;
+    --nf-navy:#0f2351; --nf-blue:#2b3dbc; --nf-orange:#f46414; --nf-text:#ecf1f6; --nf-muted:#a4b3c5; --nf-subtle:#788ca3;
+    --down:#ef4444; --partial:#f87171; --ack:#fb923c; --warn:#fbbf24; --unusual:#fdba74; --up:#22c55e; --paused:#60a5fa; --unknown:#94a3b8; }
+  * { box-sizing: border-box; } body { margin:0; font:14px/1.45 Manrope, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
+  .seletor { position: sticky; top: 0; z-index: 9; display:flex; gap:8px; padding:8px 16px; background:#000; }
+  .seletor a { color:#fff; padding:6px 12px; border-radius:6px; text-decoration:none; border:1px solid #333; }
+  .seletor a.on { background: var(--nf-orange); border-color: var(--nf-orange); color: #071421; font-weight: 700; }
+  .d { display:none; min-height: calc(100vh - 46px); } body.a .dA, body.b .dB, body.c .dC { display:block; }
+  .ico { display:inline-grid; place-items:center; width:16px; height:16px; border-radius:4px; font-size:10px; font-weight:800; color:#071421; flex:none; }
+  .s-down{background:var(--down)} .s-ack{background:var(--ack)} .s-warn{background:var(--warn)} .s-up{background:var(--up)} .s-paused{background:var(--paused)} .s-unusual{background:var(--unusual)} .s-unknown{background:var(--unknown)} .s-partial{background:var(--partial)}
+
+  /* ===== A · Sala NOC: escuro, denso, problema primeiro ===== */
+  .dA { background: var(--nf-ground); color: var(--nf-text); }
+  .dA header { display:flex; align-items:center; gap:20px; padding:0 16px; height:52px; background: var(--nf-surface); border-bottom:1px solid var(--nf-line-q); }
+  .dA header img { height:20px; } .dA nav { display:flex; gap:2px; overflow-x:auto; }
+  .dA nav a { color: var(--nf-muted); padding:16px 10px; text-decoration:none; font-weight:600; font-size:13px; border-bottom:2px solid transparent; white-space:nowrap; }
+  .dA nav a.on { color: var(--nf-text); border-color: var(--nf-orange); }
+  .dA .faixa { display:flex; height:30px; border-bottom:1px solid var(--nf-line-q); font-size:12px; font-weight:700; }
+  .dA .faixa span { display:flex; align-items:center; gap:6px; padding:0 10px; color:#071421; white-space:nowrap; overflow:hidden; }
+  .dA .corpo { display:grid; grid-template-columns: minmax(0,1fr) 300px; gap:16px; padding:16px; }
+  .dA h2 { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color: var(--nf-subtle); margin:0 0 8px; display:flex; justify-content:space-between; }
+  .dA table { width:100%; border-collapse:collapse; background: var(--nf-panel); border:1px solid var(--nf-line-q); border-radius:6px; overflow:hidden; }
+  .dA th, .dA td { padding:7px 10px; text-align:left; border-bottom:1px solid var(--nf-line-q); font-size:13px; }
+  .dA th { color: var(--nf-subtle); font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; background: var(--nf-surface); }
+  .dA td.sev { width:6px; padding:0; } .dA tr.down td.sev { background: var(--down); } .dA tr.ack td.sev { background: var(--ack); } .dA tr.warn td.sev { background: var(--warn); }
+  .dA a { color:#8fb0ff; text-decoration:none; } .dA .mut { color: var(--nf-muted); font-size:12px; }
+  .dA .btn { background: var(--nf-orange); color:#071421; border:0; border-radius:4px; padding:4px 10px; font:700 12px Manrope; }
+  .dA .btn.sec { background:transparent; color: var(--nf-text); border:1px solid var(--nf-line); }
+  .dA .pop { background: var(--nf-panel); border:1px solid var(--nf-line-q); border-radius:6px; padding:10px 12px; margin-bottom:8px; display:grid; grid-template-columns:1fr auto; gap:2px 8px; }
+  .dA .pop b { font-size:13px; } .dA .barra { grid-column:1/-1; display:flex; height:6px; border-radius:3px; overflow:hidden; background: var(--nf-line-q); }
+  .dA .novo { background: var(--nf-orange); color:#071421; font-weight:800; border-radius:4px; padding:2px 8px; font-size:12px; }
+
+  /* ===== B · Operador: claro, menu lateral marinho, cara de ERP ===== */
+  .dB { background:#eef2f7; color:#0f1b2d; display:none; }
+  body.b .dB { display:grid; grid-template-columns: 220px 1fr; }
+  .dB aside { background: var(--nf-navy); color:#dbe4f3; padding:16px 0; min-height: calc(100vh - 46px); }
+  .dB aside img { height:20px; margin:0 20px 20px; display:block; }
+  .dB aside a { display:flex; justify-content:space-between; padding:9px 20px; color:#c9d4e8; text-decoration:none; font-weight:600; font-size:13px; border-left:3px solid transparent; }
+  .dB aside a.on { background: rgba(255,255,255,.08); color:#fff; border-color: var(--nf-orange); }
+  .dB aside a em { font-style:normal; background: var(--down); color:#fff; border-radius:10px; padding:0 7px; font-size:11px; }
+  .dB main { padding:20px 24px; } .dB .topo { display:flex; align-items:center; gap:12px; margin-bottom:16px; }
+  .dB h1 { font-size:20px; margin:0; flex:1; } .dB input { border:1px solid #cdd6e3; border-radius:6px; padding:7px 10px; font:inherit; width:280px; background:#fff; }
+  .dB .btn { background: var(--nf-orange); color:#fff; border:0; border-radius:6px; padding:8px 14px; font:700 13px Manrope; }
+  .dB .btn.sec { background:#fff; color:#0f2351; border:1px solid #cdd6e3; padding:4px 10px; font-size:12px; }
+  .dB .resumo { display:flex; gap:8px; margin-bottom:16px; flex-wrap:wrap; }
+  .dB .pill { display:flex; align-items:center; gap:6px; background:#fff; border:1px solid #d9e0ea; border-radius:6px; padding:6px 10px; font-weight:700; }
+  .dB .pill small { font-weight:600; color:#4b5b73; }
+  .dB .card { background:#fff; border:1px solid #d9e0ea; border-radius:8px; margin-bottom:16px; }
+  .dB .card h2 { font-size:14px; margin:0; padding:12px 14px; border-bottom:1px solid #e6ebf2; }
+  .dB table { width:100%; border-collapse:collapse; } .dB th, .dB td { padding:8px 14px; text-align:left; border-bottom:1px solid #eef1f6; font-size:13px; }
+  .dB th { font-size:12px; color:#4b5b73; background:#f7f9fc; } .dB a { color: var(--nf-blue); font-weight:600; text-decoration:none; } .dB .mut { color:#5b6a80; font-size:12px; }
+  .dB .tag { display:inline-flex; align-items:center; gap:5px; font-weight:700; font-size:12px; }
+
+  /* ===== C · Telão: leitura a 3 m, um bloco por POP ===== */
+  .dC { background:#040c15; color: var(--nf-text); padding:20px; }
+  .dC .topo { display:flex; align-items:center; gap:24px; margin-bottom:18px; } .dC .topo img { height:30px; }
+  .dC .relogio { margin-left:auto; font-size:28px; font-weight:700; color: var(--nf-muted); }
+  .dC .totais { display:flex; gap:10px; } .dC .tot { padding:8px 16px; border-radius:8px; font-size:30px; font-weight:800; color:#071421; line-height:1; }
+  .dC .tot small { display:block; font-size:12px; font-weight:700; margin-top:4px; }
+  .dC .grade { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px,1fr)); gap:14px; }
+  .dC .pop { background: var(--nf-panel); border-radius:10px; padding:16px 18px; border-left:10px solid var(--up); }
+  .dC .pop.down { border-color: var(--down); box-shadow: 0 0 0 1px var(--down) inset; } .dC .pop.warn { border-color: var(--warn); }
+  .dC .pop h3 { margin:0 0 4px; font-size:22px; } .dC .pop .n { font-size:15px; color: var(--nf-muted); }
+  .dC .pop .prob { margin-top:10px; font-size:16px; font-weight:700; color:#ffd2d2; }
+  .dC .ticker { margin-top:18px; background: var(--nf-orange); color:#071421; border-radius:8px; padding:12px 18px; font-size:20px; font-weight:800; }
+
+  .dA .corpo > *, .dB > * { min-width: 0; }
+  @media (max-width: 760px) {
+    .dA header { flex-wrap: wrap; height: auto; padding: 8px 12px; gap: 8px; } .dA header nav { order: 3; flex: 1 1 100%; } .dA nav a { padding: 8px 10px; }
+    .dA .faixa span { padding: 0 6px; font-size: 11px; }
+    .dC .topo { flex-wrap: wrap; gap: 12px; } .dC .relogio { margin-left: 0; } .dC .tot { font-size: 22px; padding: 6px 10px; }
+    .dA .corpo { grid-template-columns: 1fr; } body.b .dB { grid-template-columns: 1fr; } .dB aside { min-height:0; display:flex; overflow-x:auto; padding:8px; }
+    .dB aside img { display:none; } .dB input { width:100%; } .dB .topo { flex-wrap:wrap; }
+    .tabela { overflow-x:auto; }
+  }
+</style>
+</head>
+<body class="a">
+<div class="seletor" role="tablist">
+  <a href="?d=a" data-d="a">A · Sala NOC</a><a href="?d=b" data-d="b">B · Operador</a><a href="?d=c" data-d="c">C · Telão</a>
+</div>
+
+<!-- A -->
+<section class="d dA" aria-label="Direção A">
+  <header><img src="../assets/netflex-white.svg" alt="Netflex">
+    <nav><a class="on" href="#">Visão geral</a><a href="#">Alarmes</a><a href="#">Dispositivos</a><a href="#">Sensores</a><a href="#">Óptica</a><a href="#">Mapas</a><a href="#">Relatórios</a><a href="#">Registros</a><a href="#">Tíquetes</a></nav>
+    <span style="margin-left:auto" class="novo">2 novos alarmes</span></header>
+  <div class="faixa" aria-label="Sensores por estado">
+    <span class="s-down" style="flex:5">5 Inativo</span><span class="s-ack" style="flex:2">1 Reconh.</span><span class="s-warn" style="flex:4">4 Aviso</span>
+    <span class="s-up" style="flex:11">11 Ativo</span><span class="s-paused" style="flex:1.2">1 Pausado</span><span class="s-unknown" style="flex:1.2">1 Desc.</span>
+  </div>
+  <div class="corpo">
+    <div><h2>Alarmes ativos <span>mais grave primeiro · atualiza em 27 s</span></h2>
+      <div class="tabela"><table><thead><tr><th></th><th>Sensor</th><th>Onde</th><th>Desde</th><th>Mensagem</th><th></th></tr></thead><tbody>
+        <tr class="down"><td class="sev"></td><td><a href="#">Ping</a></td><td class="mut">POP Norte › Rádio PTP</td><td>14 min</td><td>Sem resposta</td><td><button class="btn">Reconhecer</button></td></tr>
+        <tr class="down"><td class="sev"></td><td><a href="#">PON 1/1 sinal</a></td><td class="mut">POP Centro › OLT Centro</td><td>32 min</td><td>4 ONUs sem sinal · possível queda em massa</td><td><button class="btn">Reconhecer</button></td></tr>
+        <tr class="down"><td class="sev"></td><td><a href="#">ONU 1/1:2 RX</a></td><td class="mut">OLT Centro › PON 1/1</td><td>32 min</td><td>ONU sem sinal · Cliente exemplo 2</td><td><button class="btn">Reconhecer</button></td></tr>
+        <tr class="ack"><td class="sev"></td><td><a href="#">Sinal RSSI</a></td><td class="mut">POP Norte › Rádio PTP</td><td>2 h</td><td>Reconhecido por Cristian: chuva forte</td><td><button class="btn sec">Detalhes</button></td></tr>
+        <tr class="warn"><td class="sev"></td><td><a href="#">Sessões BGP</a></td><td class="mut">Core › BGP Borda</td><td>3 h</td><td>Limite de aviso atingido</td><td><button class="btn sec">Detalhes</button></td></tr>
+      </tbody></table></div></div>
+    <div><h2>POPs</h2>
+      <div class="pop"><b>POP Centro</b><span class="mut">8 de 15 ok</span><div class="barra"><i class="s-down" style="flex:4"></i><i class="s-warn" style="flex:3"></i><i class="s-up" style="flex:8"></i></div></div>
+      <div class="pop"><b>POP Bairro Norte</b><span class="mut">3 de 5 ok</span><div class="barra"><i class="s-down" style="flex:1"></i><i class="s-ack" style="flex:1"></i><i class="s-up" style="flex:3"></i></div></div>
+      <div class="pop"><b>Core</b><span class="mut">4 de 6 ok</span><div class="barra"><i class="s-warn" style="flex:1"></i><i class="s-unusual" style="flex:1"></i><i class="s-up" style="flex:4"></i></div></div>
+      <h2 style="margin-top:16px">Fonte</h2><div class="mut">Zabbix 8.0 · última leitura há 3 s</div></div>
+  </div>
+</section>
+
+<!-- B -->
+<section class="d dB" aria-label="Direção B">
+  <aside><img src="../assets/netflex-white.svg" alt="Netflex">
+    <a class="on" href="#">Visão geral</a><a href="#">Alarmes <em>5</em></a><a href="#">Dispositivos</a><a href="#">Sensores</a><a href="#">Óptica</a><a href="#">Mapas</a><a href="#">Relatórios</a><a href="#">Registros</a><a href="#">Tíquetes</a><a href="#">Configuração</a></aside>
+  <main>
+    <div class="topo"><h1>Visão geral</h1><input placeholder="Buscar host, sensor, IP, cliente…" aria-label="Buscar"><button class="btn">Novo tíquete</button></div>
+    <div class="resumo">
+      <span class="pill"><i class="ico s-down">!</i>5 <small>Inativo</small></span><span class="pill"><i class="ico s-ack">✓</i>1 <small>Reconhecido</small></span>
+      <span class="pill"><i class="ico s-warn">▲</i>4 <small>Aviso</small></span><span class="pill"><i class="ico s-up">✓</i>11 <small>Ativo</small></span>
+      <span class="pill"><i class="ico s-paused">❚❚</i>1 <small>Pausado</small></span><span class="pill"><i class="ico s-unknown">?</i>1 <small>Desconhecido</small></span></div>
+    <div class="card"><h2>Alarmes ativos</h2><div class="tabela"><table><thead><tr><th>Estado</th><th>Sensor</th><th>Dispositivo</th><th>Desde</th><th>Mensagem</th><th></th></tr></thead><tbody>
+      <tr><td><span class="tag"><i class="ico s-down">!</i>Inativo</span></td><td><a href="#">Ping</a></td><td class="mut">Rádio PTP Norte</td><td>14 min</td><td>Sem resposta</td><td><button class="btn sec">Reconhecer</button></td></tr>
+      <tr><td><span class="tag"><i class="ico s-down">!</i>Inativo</span></td><td><a href="#">PON 1/1 sinal</a></td><td class="mut">OLT Centro</td><td>32 min</td><td>4 ONUs sem sinal · possível queda em massa</td><td><button class="btn sec">Reconhecer</button></td></tr>
+      <tr><td><span class="tag"><i class="ico s-ack">✓</i>Reconhecido</span></td><td><a href="#">Sinal RSSI</a></td><td class="mut">Rádio PTP Norte</td><td>2 h</td><td>Cristian: chuva forte</td><td></td></tr>
+      <tr><td><span class="tag"><i class="ico s-warn">▲</i>Aviso</span></td><td><a href="#">Sessões BGP</a></td><td class="mut">BGP Borda</td><td>3 h</td><td>Limite de aviso atingido</td><td><button class="btn sec">Reconhecer</button></td></tr>
+    </tbody></table></div></div>
+    <div class="card"><h2>POPs</h2><div class="tabela"><table><thead><tr><th>POP</th><th>Pior estado</th><th>Sensores ok</th><th>ONUs online</th></tr></thead><tbody>
+      <tr><td><a href="#">POP Centro</a></td><td><span class="tag"><i class="ico s-down">!</i>Inativo</span></td><td>8 / 15</td><td>4 / 8</td></tr>
+      <tr><td><a href="#">POP Bairro Norte</a></td><td><span class="tag"><i class="ico s-down">!</i>Inativo</span></td><td>3 / 5</td><td>—</td></tr>
+      <tr><td><a href="#">Core</a></td><td><span class="tag"><i class="ico s-warn">▲</i>Aviso</span></td><td>4 / 6</td><td>—</td></tr></tbody></table></div></div>
+  </main>
+</section>
+
+<!-- C -->
+<section class="d dC" aria-label="Direção C">
+  <div class="topo"><img src="../assets/netflex-white.svg" alt="Netflex">
+    <div class="totais"><span class="tot s-down">5<small>INATIVO</small></span><span class="tot s-warn">4<small>AVISO</small></span><span class="tot s-up">11<small>ATIVO</small></span><span class="tot s-paused">1<small>PAUSADO</small></span></div>
+    <span class="relogio">14:43</span></div>
+  <div class="grade">
+    <div class="pop down"><h3>POP Centro</h3><div class="n">15 sensores · 8 ONUs</div><div class="prob">PON 1/1: 4 ONUs sem sinal</div></div>
+    <div class="pop down"><h3>POP Bairro Norte</h3><div class="n">5 sensores</div><div class="prob">Rádio PTP sem resposta</div></div>
+    <div class="pop warn"><h3>Core</h3><div class="n">6 sensores</div><div class="prob" style="color:#ffe7a3">Sessões BGP em aviso</div></div>
+    <div class="pop"><h3>Sonda local</h3><div class="n">1 sensor · ok</div></div>
+  </div>
+  <div class="ticker">2 novos alarmes · Rádio PTP Norte sem resposta há 14 min</div>
+</section>
+
+<script>
+  const d = new URLSearchParams(location.search).get("d") || "a";
+  document.body.className = d;
+  document.querySelectorAll(".seletor a").forEach((a) => a.classList.toggle("on", a.dataset.d === d));
+</script>
+</body>
+</html>
